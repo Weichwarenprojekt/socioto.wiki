@@ -18,7 +18,7 @@ type(scope): message - #<issue_number>
 
 body
 ```
-* types: feat, fix, style, refactor, ... (the types are documented here)
+* types: feat, fix, style, refactor, ... (the types are documented [here](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#type))
 * scope: server or client
 * message: a short description of the changes
 * id-block: necessary for features but optional for fixes, refactors, etc.
